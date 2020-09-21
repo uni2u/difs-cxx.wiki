@@ -1,6 +1,6 @@
 # Pib Class
 
-일반적으로 PIB (Public Information Base)는 사용자 암호화 키의 공개 부분을 저장합니다. 저장된 정보의 형식과 위치는 PIB 로케이터로 표시됩니다. PIB 는 개인 키를 저장하는 TPM (Trusted Platform Module) 과 함께 작동하도록 설계되었습니다. PIB 와 TPM 간에 일대일 연결이 있으므로 PIB 에서 TPM 로케이터를 기록하여 이 연결을 적용하고 일치하지 않는 PIB 및 TPM 에서 작동하지 않도록 합니다.
+일반적으로 PIB (Public Information Base)는 사용자 암호화 키의 공개 부분을 저장합니다. 저장된 정보의 형식과 위치는 PIB 로케이터로 표시됩니다. PIB 는 개인 키를 저장하는 [TPM (Trusted Platform Module)](https://github.com/uni2u/difs-cxx/wiki/Tpm-Class) 과 함께 작동하도록 설계되었습니다. PIB 와 TPM 간에 일대일 연결이 있으므로 PIB 에서 TPM 로케이터를 기록하여 이 연결을 적용하고 일치하지 않는 PIB 및 TPM 에서 작동하지 않도록 합니다.
 
 PIB 의 정보는 Identity-Key-Certificate 의 계층 구조로 구성됩니다. 최상위 수준에서 이 Pib 클래스는 ID 에 대한 액세스를 제공하고 기본 ID 를 설정할 수 있습니다. PibIdentity Object 를 가져온 후 ID 속성 (예: PibKey Objevct) 에 액세스 할 수 있습니다. (마찬가지로 CertificateV2 Object 는 PibKey Object 에서 얻을 수 있습니다.)
 
