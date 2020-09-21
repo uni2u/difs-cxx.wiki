@@ -13,7 +13,7 @@ PIB 의 정보는 Identity-Key-Certificate 의 계층 구조로 구성됩니다.
 - namespace: `ndn`
 
 **[Python]:**
-- Module: pyndn.security.pib
+- Module: `pyndn.security.pib`
 
 **[Java]:**
 - Package: `net.named_data.jndn.security.pib`
