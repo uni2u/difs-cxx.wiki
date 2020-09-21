@@ -20,13 +20,29 @@ Keychain 클래스는 ID 관리, 정책 구성, 패킷 서명 및 확인과 같�
 이렇게하면 `CertificateV2`, `Pib`, `Tpm` 및 `Validator` 를 사용하는 보안 `v2` 키 체인이 생성됩니다.
 
 
-**[C++]:** `KeyChain();`
+**[C++]:**
 
-**[Python]:** `def __init__(self)`
+```cpp
+KeyChain();
+```
 
-**[JavaScript]:** `var KeyChain = function KeyChain()`
+**[Python]:**
 
-**[Java]:** `public KeyChain()`
+```python
+def __init__(self)
+```
+
+**[JavaScript]:**
+
+```javascript
+var KeyChain = function KeyChain()
+```
+
+**[Java]:**
+
+```java
+public KeyChain()
+```
 
 ### KeyChain Constructor (locator strings)
 
