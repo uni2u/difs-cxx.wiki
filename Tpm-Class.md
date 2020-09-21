@@ -1,6 +1,6 @@
 # Tpm Class
 
-TPM (Trusted Platform Module) 은 사용자 암호화 키의 비공개 부분을 저장합니다. 저장된 정보의 형식과 위치는 TPM 로케이터로 표시됩니다. TPM 은 공개 키 및 인증서와 같은 관련 정보를 저장하는 PIB (Public Information Base) 와 함께 작동하도록 설계되었습니다.
+TPM (Trusted Platform Module) 은 사용자 암호화 키의 비공개 부분을 저장합니다. 저장된 정보의 형식과 위치는 TPM 로케이터로 표시됩니다. TPM 은 공개 키 및 인증서와 같은 관련 정보를 저장하는 [PIB (Public Information Base)](https://github.com/uni2u/difs-cxx/wiki/Pib-Class) 와 함께 작동하도록 설계되었습니다.
 
 TPM 은 또한 서명 및 암호 해독과 같은 암호화 변환 기능을 제공합니다.
 
