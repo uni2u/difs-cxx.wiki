@@ -17,7 +17,7 @@ Keychain 클래스는 ID 관리, 정책 구성, 패킷 서명 및 확인과 같�
 ### KeyChain Constructor (default)
 
 플랫폼에 따라 다르며 시스템 또는 사용자가 개별적으로 재정의 할 수 있는 기본 PIB 및 TPM 으로 키 체인을 만듭니다.
-이렇게하면 `CertificateV2`, `Pib`, `Tpm` 및 `Validator` 를 사용하는 보안 `v2` 키 체인이 생성됩니다.
+이렇게하면 `CertificateV2`, `Pib`, `Tpm`` 및 `Validator` 를 사용하는 보안 `v2` 키 체인이 생성됩니다.
 
 
 **[C++]:**
@@ -46,7 +46,7 @@ public KeyChain()
 
 ### KeyChain Constructor (locator strings)
 
-로케이터에 정의된 PIB 및 TPM 을 사용하기 위해 KeyChain 을 생성합니다. 그러면 CertificateV2, Pib, Tpm 및 Validator 를 사용하는 보안 v2 키 체인이 생성됩니다.
+로케이터에 정의된 PIB 및 TPM 을 사용하기 위해 KeyChain 을 생성합니다. 그러면 CertificateV2, [Pib](https://github.com/uni2u/difs-cxx/wiki/Pib-Class), [Tpm](https://github.com/uni2u/difs-cxx/wiki/Tpm-Class) 및 Validator 를 사용하는 보안 v2 키 체인이 생성됩니다.
 
 **[C++]:**
 
