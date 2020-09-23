@@ -1,0 +1,34 @@
+# NDN Platform Documentation
+
+### Getting Started Guides
+
+- Contributing Guide
+- NFD Developer Resources
+
+### NDN Protocol overview and specifications:
+
+- Named Data Networking (protocol overview)
+- NDN-TLV Packet Specification
+- Signed Interest Specification
+- Namespace-Based Scope Control
+
+### NDN technical memos
+
+- NDN Technical Memo: Naming Conventions
+
+### NDN Platform
+
+Specific versions for the NDN platform releases are available from the platform page.
+
+- NFD – Named Data Networking Forwarding Daemon
+  - NFD Homepage
+  - NFD Wiki
+  - NFD Developer’s Guide
+- NDN Libraries
+  - NDN Common Client Libraries API:
+    - C++ – NDN-CPP
+    - Python – PyNDN
+    - Javascript – NDN-JS
+    - Java – jNDN
+    - .NET (C#) – NDN-DOT-NET
+  - ndn-cxx: NDN C++ library with eXperimental eXtensions
