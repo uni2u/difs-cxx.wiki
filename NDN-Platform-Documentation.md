@@ -2,15 +2,15 @@
 
 ### Getting Started Guides
 
-- Contributing Guide
-- NFD Developer Resources
+- [Contributing Guide](https://github.com/uni2u/difs-cxx/wiki/Contributing-Guide)
+- [NFD Developer Resources](https://github.com/uni2u/difs-cxx/wiki/NFD-Developer-Resources)
 
 ### NDN Protocol overview and specifications:
 
-- Named Data Networking (protocol overview)
-- NDN-TLV Packet Specification
-- Signed Interest Specification
-- Namespace-Based Scope Control
+- [Named Data Networking](https://github.com/uni2u/difs-cxx/wiki/Named-Data-Networking) (protocol overview)
+- [NDN-TLV Packet Specification](https://github.com/uni2u/difs-cxx/wiki/NDN-TLV-Packet-Specification)
+- [Signed Interest Specification](https://github.com/uni2u/difs-cxx/wiki/Signed-Interest-Specification)
+- [Namespace-Based Scope Control](https://github.com/uni2u/difs-cxx/wiki/Namespace-Based-Scope-Control)
 
 ### NDN technical memos
 
@@ -18,17 +18,17 @@
 
 ### NDN Platform
 
-Specific versions for the NDN platform releases are available from the platform page.
+Specific versions for the NDN platform releases are available from the [platform page]().
 
 - NFD – Named Data Networking Forwarding Daemon
-  - NFD Homepage
-  - NFD Wiki
-  - NFD Developer’s Guide
+  - [NFD Homepage]()
+  - [NFD Wiki]()
+  - [NFD Developer’s Guide]()
 - NDN Libraries
   - NDN Common Client Libraries API:
-    - C++ – NDN-CPP
-    - Python – PyNDN
-    - Javascript – NDN-JS
-    - Java – jNDN
-    - .NET (C#) – NDN-DOT-NET
-  - ndn-cxx: NDN C++ library with eXperimental eXtensions
+    - C++ – [NDN-CPP]()
+    - Python – [PyNDN]()
+    - Javascript – [NDN-JS]()
+    - Java – [jNDN]()
+    - .NET (C#) – [NDN-DOT-NET]()
+  - [ndn-cxx: NDN C++ library with eXperimental eXtensions]()
