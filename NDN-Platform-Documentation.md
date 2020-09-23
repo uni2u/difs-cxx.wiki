@@ -7,7 +7,7 @@
 
 ### NDN Protocol overview and specifications:
 
-- [Named Data Networking](https://github.com/uni2u/difs-cxx/wiki/Named-Data-Networking) (protocol overview)
+- [Named Data Networking](https://named-data.net/wp-content/uploads/2014/04/tr-ndn-0019-ndn.pdf) (protocol overview)
 - [NDN-TLV Packet Specification](https://github.com/uni2u/difs-cxx/wiki/NDN-TLV-Packet-Specification)
 - [Signed Interest Specification](https://github.com/uni2u/difs-cxx/wiki/Signed-Interest-Specification)
 - [Namespace-Based Scope Control](https://github.com/uni2u/difs-cxx/wiki/Namespace-Based-Scope-Control)
