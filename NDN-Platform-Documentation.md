@@ -3,7 +3,7 @@
 ### Getting Started Guides
 
 - [Contributing Guide](https://github.com/named-data/NFD/blob/master/CONTRIBUTING.md)
-- [NFD Developer Resources](https://github.com/uni2u/difs-cxx/wiki/NFD-Developer-Resources)
+- [NFD Developer Resources](https://redmine.named-data.net/projects/nfd/wiki#NFD-Developer-Resources)
 
 ### NDN Protocol overview and specifications:
 
