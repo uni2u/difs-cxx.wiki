@@ -47,7 +47,7 @@ TLV-LENGTH = VAR-NUMBER-1 / VAR-NUMBER-3 / VAR-NUMBER-5 / VAR-NUMBER-9
 TLV-VALUE = *OCTET
 ```
 
-TLV-TYPE 은 `1-4294967295` (포함) 범위에 있어야 합니다. 0 은 유효하지 않은 TLV 요소를 나타내기 위해 예약되어 있으며 와이어에 나타나지 않아야합니다. TLV-TYPE 은 모든 중첩 수준에서 고유해야 합니다. 이 문서의 [TLV-TYPE number assignments](https://github.com/uni2u/difs-cxx/wiki/09_NDN-Packet-Format-0.3-TLV-Type#types) 섹션에는 초기 TLV-TYPE 할당이 나열되어 있습니다.
+TLV-TYPE 은 `1-4294967295` (포함) 범위에 있어야 합니다. 0 은 유효하지 않은 TLV 요소를 나타내기 위해 예약되어 있으며 와이어에 나타나지 않아야합니다. TLV-TYPE 은 모든 중첩 수준에서 고유해야 합니다. 이 문서의 [TLV-TYPE number assignments](https://github.com/uni2u/difs-cxx/wiki/09_NDN-Packet-Format-0.3-TLV-Type) 섹션에는 초기 TLV-TYPE 할당이 나열되어 있습니다.
 
 `TLV-LENGTH` 필드는 `TLV-VALUE` 가 사용하는 바이트 수를 나타냅니다. `TLV-TYPE` 및 `TLV-LENGTH` 필드 자체가 차지하는 바이트 수는 포함되지 않습니다. 특히, 빈 페이로드 TLV 는 0 과 같은 `TLV-LENGTH` 를 전달합니다.
 
