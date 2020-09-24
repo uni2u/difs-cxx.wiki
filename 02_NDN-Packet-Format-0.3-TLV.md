@@ -2,7 +2,7 @@
 
 ## Type-Length-Value (TLV) Encoding
 
-각 NDN 패킷은 TLV (Type-Length-Value) 형식으로 인코딩 됩니다. NDN Interest 및 데이터 패킷은 첫번째 및 가장 바깥쪽 TLV<sub>0</sub> 의 유형 번호로 구분됩니다.
+각 NDN 패킷은 TLV (Type-Length-Value) 형식으로 인코딩 됩니다. NDN Interest 및 데이터 패킷은 첫번째 및 가장 최초의 TLV<sub>0</sub> 의 유형 번호로 구분됩니다.
 
 NDN 패킷은 주로 TLV<sub>0</sub> 내부의 TLV 모음입니다. 일부 TLV 에는 하위 TLV 가 포함될 수 있으며 각 하위 TLV 는 추가 중첩 될 수도 있습니다. 기본 설계 원칙은 TLV<sub>i</sub> 의 순서를 결정적으로 유지하고 중첩 수준을 가능한 한 작게 유지하여 처리 오버헤드와 오류 가능성을 최소화하는 것입니다.
 
