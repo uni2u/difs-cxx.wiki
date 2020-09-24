@@ -1,6 +1,11 @@
 # NDN Packet Format Specification version 0.3
 
 - [NDN Packet Format 0.3 Introduction](https://github.com/uni2u/difs-cxx/wiki/01_NDN-Packet-Format-0.3-Introduction)
+  - [Type-Length-Value (TLV) Encoding](https://github.com/uni2u/difs-cxx/wiki/01_NDN-Packet-Format-0.3-Introduction#Type-Length-Value-(TLV)-Encoding)
+    - [Variable Size Encoding for Type (T) and Length (L)](https://github.com/uni2u/difs-cxx/wiki/01_NDN-Packet-Format-0.3-Introduction#Variable-Size-Encoding-for-Type-(T)-and-Length-(L))
+    - [NDN TLV Encoding](https://github.com/uni2u/difs-cxx/wiki/01_NDN-Packet-Format-0.3-Introduction#NDN-TLV-Encoding)
+    - [Non-Negative Integer Encoding](https://github.com/uni2u/difs-cxx/wiki/01_NDN-Packet-Format-0.3-Introduction#Non-Negative-Integer-Encoding)
+    - [Considerations for Evolvability of TLV-Based Encoding](https://github.com/uni2u/difs-cxx/wiki/01_NDN-Packet-Format-0.3-Introduction#Considerations-for-Evolvability-of-TLV-Based-Encoding)
 - [NDN Packet Format 0.3 TLV](https://github.com/uni2u/difs-cxx/wiki/02_NDN-Packet-Format-0.3-TLV)
 - [NDN Packet Format 0.3 Name](https://github.com/uni2u/difs-cxx/wiki/03_NDN-Packet-Format-0.3-Name)
 - [NDN Packet Format 0.3 Interest](https://github.com/uni2u/difs-cxx/wiki/04_NDN-Packet-Format-0.3-Interest)
