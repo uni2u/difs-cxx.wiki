@@ -16,7 +16,7 @@ SignatureInfo = SIGNATURE-INFO-TYPE TLV-LENGTH
 SignatureValue = SIGNATURE-VALUE-TYPE TLV-LENGTH *OCTET
 ```
 
-`SignatureInfo` 요소는 사용 된 디지털 서명 알고리즘과 [KeyLocator]() 와 같은 상위 인증서를 찾기위한 기타 관련 정보를 완전히 설명합니다.
+`SignatureInfo` 요소는 사용 된 디지털 서명 알고리즘과 [KeyLocator](#KeyLocator) 와 같은 상위 인증서를 찾기위한 기타 관련 정보를 완전히 설명합니다.
 
 `SignatureValue` 요소는 서명의 실제 비트를 보유합니다. 이 요소의 TLV-VALUE 의 정확한 인코딩은 특정 서명 유형에 따라 다릅니다. 자세한 내용은 [Different Types of Signatures]() 을 참조하십시오.
 
