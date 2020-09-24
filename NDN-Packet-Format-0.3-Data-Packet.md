@@ -54,9 +54,9 @@ FreshnessPeriod = FRESHNESS-PERIOD-TYPE TLV-LENGTH NonNegativeInteger
 
 선택 사항인 `FreshnessPeriod` 는 이 데이터가 도착한 후 "non-fresh" 로 표시하기 전에 노드가 대기해야 하는 시간을 나타냅니다. 인코딩 된 값은 밀리 초입니다. "non-fresh" 데이터는 여전히 유효한 데이터입니다. `FreshnessPeriod` 의 만료는 생산자가 새로운 데이터를 생성했을 수 있음을 의미합니다.
 
-데이터 패킷이 0 보다 큰 `FreshnessPeriod` 를 전달하는 경우 노드는 처음에 이를 "fresh" 것으로 간주해야합니다. 데이터가 `FreshnessPeriod` 밀리 초 동안 노드에 상주 한 후에는 "non-fresh" 로 표시됩니다. 데이터에 `FreshnessPeriod` 가 없거나 0 과 같은 `FreshnessPeriod` 가 있는 경우 즉시 "non-fresh" 로 표시해야 합니다.
+데이터 패킷이 0 보다 큰 `FreshnessPeriod` 를 전달하는 경우 노드는 처음에 이를 "fresh" 로 간주해야 합니다. 데이터가 `FreshnessPeriod` 밀리 초 동안 노드에 상주 한 후 "non-fresh" 로 표시됩니다. 데이터에 `FreshnessPeriod` 가 없거나 0 과 같은 `FreshnessPeriod` 가 있는 경우 즉시 "non-fresh" 로 표시해야 합니다.
 
-Interest 에 `MustBeFresh` 요소가 포함 된 경우 노드는 이 Interest 에 대한 응답으로 "fresh" 데이터를 반환해서는 안됩니다. 그 효과는 "non-fresh" 데이터가 존재하지 않는 경우와 동일합니다 (즉, Interest 가 스토어의 다른 데이터와 일치하거나 실패하면 다른 노드로 전달 될 수 있음). `FreshnessPeriod` 값이 양수인 "non-fresh" 데이터 패킷의 정확한 복제가 노드에 도착하면 노드는 지정된 기간 동안이를 "fresh" 것으로 다시 표시해야합니다 (SHOULD).
+Interest 에 `MustBeFresh` 요소가 포함 된 경우 노드는 이 Interest 에 대한 응답으로 "fresh" 데이터를 반환해서는 안됩니다. 그 효과는 "non-fresh" 데이터가 존재하지 않는 경우와 동일합니다 (즉, Interest 가 스토어의 다른 데이터와 일치하거나 실패하면 다른 노드로 전달 될 수 있음). `FreshnessPeriod` 값이 양수인 "non-fresh" 데이터 패킷의 정확한 복제가 노드에 도착하면 노드는 지정된 기간 동안 "fresh" 로 다시 표시해야 합니다 (SHOULD).
 
 #### FinalBlockId
 
@@ -64,7 +64,7 @@ Interest 에 `MustBeFresh` 요소가 포함 된 경우 노드는 이 Interest �
 FinalBlockId = FINAL-BLOCK-ID-TYPE TLV-LENGTH NameComponent
 ```
 
-선택적 FinalBlockId 는 조각 시퀀스에서 최종 블록을 식별합니다. 최종 블록 자체에 있어야하며 소비자에게 최종 경고를 제공하기 위해 다른 조각에도 존재할 수 있습니다. 여기의 값은 최종 블록의 마지막 명시적 이름 구성 요소와 같아야 합니다.
+선택적 FinalBlockId 는 조각 시퀀스에서 최종 블록을 식별합니다. 최종 블록 자체에 있어야하며 소비자에게 최종 경고를 제공하기 위해 다른 조각에도 존재할 수 있습니다. 여기의 값은 최종 블록의 마지막 명시적 name component 와 같아야 합니다.
 
 ### Content
 
