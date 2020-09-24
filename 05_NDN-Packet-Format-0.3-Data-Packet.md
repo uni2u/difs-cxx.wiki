@@ -12,13 +12,13 @@ Data = DATA-TYPE TLV-LENGTH
          DataSignature
 ```
 
-데이터 패킷은 `Name`, optional information ([MetaInfo]()) 의 일부 추가 비트 및 디지털 서명 ([DataSignature]()) 과 함께 임의의 이진 데이터 (optional [Content]() 요소에 보관 됨) 를 나타냅니다.
+데이터 패킷은 `Name`, optional information ([MetaInfo](https://github.com/uni2u/difs-cxx/wiki/05_NDN-Packet-Format-0.3-Data-Packet#MetaInfo)) 의 일부 추가 비트 및 디지털 서명 ([DataSignature](https://github.com/uni2u/difs-cxx/wiki/06_NDN-Packet-Format-0.3-Signature#Data-Signature)) 과 함께 임의의 이진 데이터 (optional [Content](https://github.com/uni2u/difs-cxx/wiki/05_NDN-Packet-Format-0.3-Data-Packet#Content) 요소에 보관 됨) 를 나타냅니다.
 
-[TLV evolvability Guidelines]() 에서 권장하는 대로 인식되지 않은 중요하지 않은 TLV 요소가 데이터 패킷에 나타날 수 있습니다. 그러나 `Name` 요소 앞에 표시되지 않아야 합니다.
+[TLV evolvability Guidelines](https://github.com/uni2u/difs-cxx/wiki/02_NDN-Packet-Format-0.3-TLV#NDN-TLV-Encoding) 에서 권장하는 대로 인식되지 않은 중요하지 않은 TLV 요소가 데이터 패킷에 나타날 수 있습니다. 그러나 `Name` 요소 앞에 표시되지 않아야 합니다.
 
 ### Name
 
-[Name]() 문서를 참조하십시오.
+[Name](https://github.com/uni2u/difs-cxx/wiki/03_NDN-Packet-Format-0.3-Name#Name) 문서를 참조하십시오.
 
 ### MetaInfo
 
@@ -40,11 +40,11 @@ ContentType = CONTENT-TYPE-TYPE TLV-LENGTH NonNegativeInteger
 | ContentType | Assigned number | Description of the content |
 |:---|:---|:---|
 |BLOB|0|Data Name 으로 식별되는 페이로드; 이것이 기본 ContentType 입니다.|
-|LINK|1|위임 목록 ([Link Object]() 참조)|
+|LINK|1|위임 목록 ([Link Object](https://github.com/uni2u/difs-cxx/wiki/07_NDN-Packet-Format-0.3-Link-Object#Link-Object) 참조)|
 |KEY|2|public key|
 |NACK|3|application-level NACK|
 
-다른 ContentType 번호는 [NDN Packet Specification Wiki]() 에서 정의된 것과 같이 할당 및 유지됩니다.
+다른 ContentType 번호는 [NDN Packet Specification Wiki](https://redmine.named-data.net/projects/ndn-tlv/wiki/ContentType) 에서 정의된 것과 같이 할당 및 유지됩니다.
 
 #### FreshnessPeriod
 
