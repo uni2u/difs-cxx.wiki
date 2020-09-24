@@ -9,7 +9,7 @@ Signed Interest 는 다음과 같은 Interest 입니다:
 - Name 은 `ParametersSha256DigestComponent` 로 끝납니다.
 - `InterestSignature` 가 있습니다.
 
-`InterestSignature` 에 대한 자세한 내용은 [Interest Signature section]() 을 참조하십시오.
+`InterestSignature` 에 대한 자세한 내용은 [Interest Signature section](https://github.com/uni2u/difs-cxx/wiki/06_NDN-Packet-Format-0.3-Signature#Interest-Signature) 을 참조하십시오.
 
 ### Construction of Signed Interest
 
@@ -18,15 +18,15 @@ Signed Interest 는 다음과 같은 Interest 입니다:
 1. 위치에 관계없이 `Name` 에서 모든 `ParametersSha256DigestComponent` 구성 요소가있는 경우 제거합니다.
 2. `ApplicationParameters` 요소가 없으면 Interest 에 길이가 0 인 `ApplicationParameters` 요소를 추가합니다.
 3. `InterestSignatureInfo` 요소를 준비하고 Interest 끝에 추가하십시오.
-4. [Interest Signature section]() 에 따라 암호화 서명을 계산합니다.
+4. [Interest Signature section](https://github.com/uni2u/difs-cxx/wiki/06_NDN-Packet-Format-0.3-Signature#Interest-Signature) 에 따라 암호화 서명을 계산합니다.
 5. 계산 된 서명을 Interest 끝에 `InterestSignatureValue` 요소로 삽입합니다.
-6. [Interest Parameters Digest Component](https://named-data.net/doc/NDN-packet-spec/current/name.html#interest-parameters-digest-component) 섹션에 따라 `ParametersSha256DigestComponent` 를 계산하고 `Name` 끝에 추가합니다.
+6. [Interest Parameters Digest Component](https://github.com/uni2u/difs-cxx/wiki/03_NDN-Packet-Format-0.3-Name#Implicit-Digest-Component) 섹션에 따라 `ParametersSha256DigestComponent` 를 계산하고 `Name` 끝에 추가합니다.
 
 ### Signed Interest processing
 
 Interest 를 받으면 생산자는 Interest Name prefix 에 따라 Interest 서명이 필요한지 여부를 알 수 있어야 합니다. 수신 된 Interest 에 서명이 필요한 경우 애플리케이션 프로토콜 또는 생산자는 `InterestSignatureInfo` 에 `SignatureNonce`/`SignatureTime`/`SignatureSeqNum` 이 있어야하는지 여부를 명시적으로 정의해야 합니다. 필수 요소가 누락 된 경우 Interest 를 유효하지 않은 것으로 처리하십시오. 또한 다음 조건 중 하나에 해당하는 경우 서명 된 Interest 를 무효로 취급해야 합니다.
 
-1. last name 구성 요소가 `ParametersSha256DigestComponent` 가 아니거나 [Interest Parameters Digest Component]() 섹션에 따라 TLV-VALUE 가 올바르지 않습니다.
+1. last name 구성 요소가 `ParametersSha256DigestComponent` 가 아니거나 [Interest Parameters Digest Component](https://github.com/uni2u/difs-cxx/wiki/03_NDN-Packet-Format-0.3-Name#Implicit-Digest-Component) 섹션에 따라 TLV-VALUE 가 올바르지 않습니다.
 2. `InterestSignatureInfo` 요소가 누락되었거나 `InterestSignatureInfo` 요소에서 필수 하위 요소가 누락되었습니다.
 3. `InterestSignatureValue` 요소가 없습니다.
 4. 서명은 암호화 방식으로 확인할 수 없습니다.
