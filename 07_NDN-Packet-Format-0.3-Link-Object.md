@@ -2,7 +2,7 @@
 
 ## Link Object
 
-Link Object 는 다음과 같이 정의 된 [Data packet]() 패킷의 특수한 형식입니다.
+Link Object 는 다음과 같이 정의 된 [Data packet](https://github.com/uni2u/difs-cxx/wiki/05_NDN-Packet-Format-0.3-Data-Packet#Data-Packet) 패킷의 특수한 형식입니다.
 
 ```
 LinkObject = DATA-TYPE TLV-LENGTH
