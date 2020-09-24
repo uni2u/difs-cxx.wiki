@@ -18,9 +18,9 @@ Interest = INTEREST-TYPE TLV-LENGTH
 
 `Name` 은 Interest 패킷에서 유일한 필수 요소입니다. Interest 가 네트워크 링크를 통해 전송 될 때 `Nonce` 가 필요합니다. 즉, 준수 전달자 (compliant forwarder) 는 Interest 가 누락 된 경우 Nonce 요소로 Interest 를 늘려야합니다. `CanBePrefix`, `MustBeFresh`, `InterestLifetime` 및 `ForwardingHint` 는 Interest 일치 또는 전달을 안내하는 선택적 요소입니다. Interest 에는 선택적인`ApplicationParameters` 요소도 포함될 수 있습니다.
 
-Interest 에 `InterestSignature` 가 포함되어 있으면 Signed Interest 로 간주됩니다. 자세한 내용은 [Signed Interest](https://named-data.net/doc/NDN-packet-spec/current/signed-interest.html) 섹션을 참조하십시오.
+Interest 에 `InterestSignature` 가 포함되어 있으면 Signed Interest 로 간주됩니다. 자세한 내용은 [Signed Interest](https://github.com/uni2u/difs-cxx/wiki/08_NDN-Packet-Format-0.3-Signed-Interest) 섹션을 참조하십시오.
 
-[TLV evolvability Guidelines](https://named-data.net/doc/NDN-packet-spec/current/tlv.html#evolvability) 에서 권장하는 대로 인식되지 않는 중요하지 않은 TLV 요소가 Interest 패킷에 나타날 수 있습니다. 그러나 `Name` 요소 앞에 표시되지 않아야 합니다.
+[TLV evolvability Guidelines](https://github.com/uni2u/difs-cxx/wiki/02_NDN-Packet-Format-0.3-TLV#NDN-TLV-Encoding) 에서 권장하는 대로 인식되지 않는 중요하지 않은 TLV 요소가 Interest 패킷에 나타날 수 있습니다. 그러나 `Name` 요소 앞에 표시되지 않아야 합니다.
 
 ### Name
 
@@ -109,4 +109,4 @@ HopLimit = HOP-LIMIT-TYPE
 ApplicationParameters = APPLICATION-PARAMETERS-TYPE TLV-LENGTH *OCTET
 ```
 
-`ApplicationParameters` 요소는 데이터 요청을 매개 변수화 하는 임의의 데이터를 전달할 수 있습니다. Interest 의 Name 은 매개 변수화 된 Interest 분야의 고유성과 무결성을 보장하기 위해 Interest 분야 매개 변수 요약 구성 요소를 포함해야 합니다 (추가 세부 사항은 [Parameters Digest Component section]() 참조).
+`ApplicationParameters` 요소는 데이터 요청을 매개 변수화 하는 임의의 데이터를 전달할 수 있습니다. Interest 의 Name 은 매개 변수화 된 Interest 분야의 고유성과 무결성을 보장하기 위해 Interest 분야 매개 변수 요약 구성 요소를 포함해야 합니다 (추가 세부 사항은 [Parameters Digest Component section](https://github.com/uni2u/difs-cxx/wiki/03_NDN-Packet-Format-0.3-Name#Parameters-Digest-Component) 참조).
