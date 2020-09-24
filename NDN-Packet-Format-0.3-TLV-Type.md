@@ -44,7 +44,7 @@
 
 > Note
 >
-> 본 명세서의 ABNF 문법은 `X` 요소의 TLV-TYPE 을 `X-TYPE` 으로 표시합니다. 예를 들어 `INTEREST-TYPE` 은 `VAR-NUMBER-1` 형식으로 인코딩 된 `Interest` 의 TLV-TYPE 인 `% x05` 를 의미합니다.
+> 본 명세서의 ABNF 문법은 `X` 요소의 TLV-TYPE 을 `X-TYPE` 으로 표시합니다. 예를 들어 `INTEREST-TYPE` 은 `VAR-NUMBER-1` 형식으로 인코딩 된 `Interest` 의 TLV-TYPE 인 `%x05` 를 의미합니다.
 
 ### TLV-TYPE number reservations
 
