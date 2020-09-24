@@ -39,7 +39,7 @@ CanBePrefix = CAN-BE-PREFIX-TYPE
 
 존재하지 않는 경우 `Name` 요소는 데이터 패킷의 정확한 name 이거나 전체 name 입니다.
 
-- `Name` 의 마지막 구성 요소에 `ImplicitSha256DigestComponent` 유형이있는 경우 Interest 는 암시적 다이제스트 구성 요소를 포함하는 전체 name 을 가진 데이터 패킷에만 일치 할 수 있습니다.
+- `Name` 의 마지막 구성 요소에 `ImplicitSha256DigestComponent` 유형이 있는 경우 Interest 는 암시적 다이제스트 구성 요소를 포함하는 전체 name 을 가진 데이터 패킷에만 일치 할 수 있습니다.
 - 마지막 구성 요소에 다른 유형이 있는 경우 암시적 다이제스트 구성 요소를 고려하지 않고 Interest 의 `Name` 요소에 있는 모든 name component 가 Data 의 `Name` 요소에 있는 component 와 같으면 Interest 가 Data 와 일치합니다.
 
 ### MustBeFresh
@@ -49,7 +49,7 @@ MustBeFresh = MUST-BE-FRESH-TYPE
               TLV-LENGTH ; == 0
 ```
 
-'MustBeFresh' 요소의 유무는 컨텐츠 저장소가 오래된 데이터로 Interest 를 충족시킬 수 있는지 여부를 나타냅니다. 자세한 내용은 [FreshnessPeriod 섹션]() 을 참조하십시오.
+'MustBeFresh' 요소의 유무는 CS (Content Store) 가 오래된 데이터로 Interest 를 충족시킬 수 있는지 여부를 나타냅니다. 자세한 내용은 [FreshnessPeriod 섹션]() 을 참조하십시오.
 
 ### ForwardingHint
 
@@ -69,7 +69,7 @@ Nonce = NONCE-TYPE
         4OCTET
 ```
 
-Nonce 는 무작위로 생성 된 4 옥텟 긴 바이트 문자열을 전달합니다. Name 과 Nonce 의 조합은 Interest 패킷을 고유하게 식별해야 합니다. 반복되는 Interest 를 감지하는데 사용됩니다.
+Nonce 는 무작위로 생성 된 4 옥텟 문자열을 전달합니다. Name 과 Nonce 의 조합은 Interest 패킷을 고유하게 식별해야 합니다. 반복되는 Interest 를 감지하는데 사용됩니다.
 
 ### InterestLifetime
 
@@ -77,7 +77,7 @@ Nonce 는 무작위로 생성 된 4 옥텟 긴 바이트 문자열을 전달합�
 InterestLifetime = INTEREST-LIFETIME-TYPE TLV-LENGTH NonNegativeInteger
 ```
 
-`InterestLifetime` 은 Interest timeout 되기 전까지 남은 (대략적인) 시간을 나타냅니다. 값은 밀리 초 입니다. 타임 아웃은 현재 노드에서 Interest 의 도착 시간에 상대적 입니다.
+`InterestLifetime` 은 Interest 가 timeout 되기 전까지 남은 (대략적인) 시간을 나타냅니다. 값은 밀리 초 입니다. 타임 아웃은 현재 노드에서 Interest 의 도착 시간에 상대적 입니다.
 
 Interests 를 전달하는 노드는 전달하기 전에 노드에서 소요 된 시간을 고려하여 수명을 줄일 수 있지만 반드시 그렇게 할 필요는 없습니다. 이러한 조정은 비교적 큰 지연 (초 단위로 측정) 에 대해서만 수행하는 것이 좋습니다.
 
@@ -109,4 +109,4 @@ HopLimit = HOP-LIMIT-TYPE
 ApplicationParameters = APPLICATION-PARAMETERS-TYPE TLV-LENGTH *OCTET
 ```
 
-`ApplicationParameters` 요소는 데이터 요청을 매개변수화 하는 임의의 데이터를 전달할 수 있습니다. Interest 의 Name 은 매개변수화 된 Interest 분야의 고유성과 무결성을 보장하기 위해 Interest 분야 매개 변수 요약 구성 요소를 포함해야 합니다 (추가 세부 사항은 [Parameters Digest Component section]() 참조).
+`ApplicationParameters` 요소는 데이터 요청을 매개 변수화 하는 임의의 데이터를 전달할 수 있습니다. Interest 의 Name 은 매개 변수화 된 Interest 분야의 고유성과 무결성을 보장하기 위해 Interest 분야 매개 변수 요약 구성 요소를 포함해야 합니다 (추가 세부 사항은 [Parameters Digest Component section]() 참조).
