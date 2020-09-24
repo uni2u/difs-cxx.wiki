@@ -58,7 +58,7 @@ TLV-TYPE 은 `1-4294967295` (포함) 범위에 있어야 합니다. 0 은 유효
 NDN 패킷 형식의 많은 TLV 요소는 다음 정의와 함께 음이 아닌 정수를 TLV-VALUE 로 사용합니다.
 
 ```
-NonNegativeInteger = 1OCTET / 2OCTET / 4OCTET / 8OCTET
+NonNegativeInteger = 1 OCTET / 2 OCTET / 4 OCTET / 8 OCTET
 ```
 
 `NonNegativeInteger` 를 포함하는 TLV 요소의 TLV-LENGTH 는 1, 2, 4 또는 8 이어야 합니다. TLV-LENGTH 에 따라 `NonNegativeInteger` 는 다음과 같이 인코딩됩니다.
