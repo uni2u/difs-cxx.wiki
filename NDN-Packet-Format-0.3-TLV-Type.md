@@ -58,7 +58,7 @@
 |16|Reserved, formerly _Exclude_|
 |17|Reserved, formerly _ChildSelector_|
 |19|Reserved, formerly _Any_|
-|32\Reserved, formerly _SelectedDelegation_|
+|32|Reserved, formerly _SelectedDelegation_|
 |[80, 100]|Reserved for assignments related to local-link data processing, e.g., [NDNLP](https://redmine.named-data.net/projects/nfd/wiki/NDNLPv2), etc. (1-byte encoding)|
 |[101, 127]|Reserved for assignments related to the forwarder (1-byte encoding)|
 |all other numbers in [1, 127]|Reserved for future assignments (1-byte encoding)|
